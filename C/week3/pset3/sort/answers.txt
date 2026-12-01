@@ -1,0 +1,11 @@
+sort1 uses: bubble sort
+
+How do you know?: Because when I run sort1 with a reversed file si the slowest, because it needs to swap all the numebers
+
+sort2 uses: merge sort
+
+How do you know?: Because when I run sort2 with a random file it is the fastest to restore the order
+
+sort3 uses: selection sort
+
+How do you know?: Because when I run sort3 with sorted50000.txt it is the slowest, meanwhile sort1 and sort2 does it instantly, because they divide or swap the numbers, and they doesn't need to scan the whole file
